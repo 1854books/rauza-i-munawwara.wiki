@@ -1,0 +1,1 @@
+Gerhardt, Paul. <a href="https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_%28postcard%29.jpg">*Taj Mahal, Agra*</a>. Lithograph, Court sized, Divided back, 12.25 x 8.70 cm., The Ravi Varma Press, 1899.
